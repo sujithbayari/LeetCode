@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/sujithbayari/LeetCode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/sujithbayari/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sujithbayari/LeetCode/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/sujithbayari/LeetCode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/sujithbayari/LeetCode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/sujithbayari/LeetCode/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/sujithbayari/LeetCode/tree/master/0412-fizz-buzz) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sujithbayari/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sujithbayari/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sujithbayari/LeetCode/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/sujithbayari/LeetCode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/sujithbayari/LeetCode/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sujithbayari/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/sujithbayari/LeetCode/tree/master/0451-sort-characters-by-frequency) |
