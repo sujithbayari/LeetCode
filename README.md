@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sujithbayari/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/sujithbayari/LeetCode/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/sujithbayari/LeetCode/tree/master/0704-binary-search) |
+| [0746-min-cost-climbing-stairs](https://github.com/sujithbayari/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/sujithbayari/LeetCode/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/sujithbayari/LeetCode/tree/master/0881-boats-to-save-people) |
 | [1480-running-sum-of-1d-array](https://github.com/sujithbayari/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sujithbayari/LeetCode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/sujithbayari/LeetCode/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/sujithbayari/LeetCode/tree/master/0198-house-robber) |
+| [0746-min-cost-climbing-stairs](https://github.com/sujithbayari/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/sujithbayari/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sujithbayari/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Backtracking
